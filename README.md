@@ -10,7 +10,7 @@ as sibling-repo context when reviewing pull requests in other repositories under
 - `docs/rfcs/`: Request for Comments proposals
 - `docs/research/`: the research note template (notes live next to the work that asked)
 - `docs/FORMAT.md`: the format every record follows
-- `.claude/skills/`: the `adr`, `rfc` and `research` skills, and `INDEX.md`
+- `.claude/skills/`: the `adr`, `rfc` and `research` skills, the `ponytail` and `ponytail-review` coding skills, and `INDEX.md`
 - `scripts/check_records.py`: the format checker
 
 ## Writing a record
